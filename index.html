@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnHub — Computer Courses</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">L</div>
+        <div>
+          <strong>LearnHub</strong>
+          <span>Computer Courses</span>
+        </div>
+      </div>
+      <div class="side-label">Categories</div>
+      <nav id="categoryNav"></nav>
+      <div class="sidebar-footer">
+        <div class="mini-card">
+          <span>🎯</span>
+          <div><b>Start learning</b><small>Pick a category to explore</small></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+        <div>
+          <div class="eyebrow">LEARNING LIBRARY</div>
+          <h1>Computer Course Explorer</h1>
+        </div>
+        <div class="search-wrap">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search courses, skills...">
+        </div>
+      </header>
+
+      <section class="hero">
+        <div>
+          <span class="pill">📚 Learn by category</span>
+          <h2>Build practical computer skills<br><em>for the real world.</em></h2>
+          <p>Explore beginner to professional courses with real-world examples, documents, tools and websites.</p>
+
+          <a
+            href="https://comlearnhub.github.io"
+            class="hero-link"
+            target="_blank"
+            rel="noopener noreferrer">
+             ⬅  Home
+          </a>
+        </div>
+        <div class="hero-shape">
+          <div class="float-card c1">💻 <b>Practice</b><small>Real projects</small></div>
+          <div class="float-card c2">🚀 <b>Career</b><small>Job-ready skills</small></div>
+          <div class="hero-orb">✦</div>
+        </div>
+      </section>
+
+      <section class="content">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">EXPLORE</span>
+            <h2 id="sectionTitle">Popular Categories</h2>
+          </div>
+          <span id="courseCount" class="count-badge"></span>
+        </div>
+        <div id="categoryGrid" class="category-grid"></div>
+
+        <div id="detailsPanel" class="details-panel hidden">
+          <div class="detail-head">
+            <button id="backBtn" class="back-btn">← All categories</button>
+            <div class="detail-title">
+              <div id="detailIcon" class="detail-icon"></div>
+              <div><span id="detailTag" class="eyebrow"></span><h2 id="detailName"></h2></div>
+            </div>
+            <p id="detailDescription"></p>
+          </div>
+          <div class="detail-layout">
+            <div>
+              <div class="section-head compact"><h3>Courses</h3><span id="detailCourseCount" class="count-badge"></span></div>
+              <div id="courseList" class="course-list"></div>
+            </div>
+            <aside class="example-card">
+              <span class="example-label">REAL-WORLD EXAMPLE</span>
+              <h3 id="exampleTitle"></h3>
+              <p id="exampleText"></p>
+              <div class="example-tools" id="exampleTools"></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <footer>© 2026 LearnHub · Practical computer learning library</footer>
+    </main>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
